@@ -1,0 +1,11 @@
+2026-03-06 03:27:50,415 - ERROR - Token refresh failed: ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})
+2026-03-06 03:27:50,419 - INFO - Starting OAuth flow...
+2026-03-06 03:27:51,110 - INFO - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=649426565303-l5l43s43cg7adc4ogm6stvhtdnkmr9kq.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8081%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.send+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.compose&state=hUCvDL46CxUdLKR0CpnAq4gdKHUeDe&code_challenge=9zKKklYVywY-MmgWYlVYVclsenj7ZWp6aRvdIOmIe7U&code_challenge_method=S256&access_type=offline
+2026-03-06 06:25:36,187 - ERROR - Credentials file not found: C:\Q-4\hackathon-0\silver_tier\scripts\credentials\credentials.json
+2026-03-06 06:25:36,187 - INFO - Email MCP Server started
+2026-03-06 06:25:36,188 - ERROR - Error sending email: 'NoneType' object has no attribute 'users'
+2026-03-06 23:57:11,922 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-06 23:57:11,968 - INFO - Email MCP Server started
+2026-03-06 23:58:26,158 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-06 23:58:26,165 - INFO - Email MCP Server started
+2026-03-06 23:58:28,834 - INFO - Email sent to mansoordigitalworld@gmail.com: AI Agent Test

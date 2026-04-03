@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "5916c0429ee9e678",
+    "type": "split",
+    "children": [
+      {
+        "id": "e7a6d941eeeaded9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f26011b94e2ff6a0",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ee8a7584af79796d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d0c8b3f34f408285",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0ff739d43715fb56",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4236f658c36bb8e1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e0dfde08627c0fdf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2136e2890415d787",
+    "type": "split",
+    "children": [
+      {
+        "id": "468ee865223fdd00",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "61593270a0408813",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "eb5fcc3246ebc2a0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b1160384fd88f529",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c77a24c625b018dc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a95a431511d47ff6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f26011b94e2ff6a0",
+  "lastOpenFiles": [
+    "create_invoice.py",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/providers/proxyProvider.js.map",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/providers/proxyProvider.js",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/providers/proxyProvider.d.ts.map",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/providers/proxyProvider.d.ts",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/middleware/clientAuth.js",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/middleware/clientAuth.js.map",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/middleware/clientAuth.d.ts",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/middleware/clientAuth.d.ts.map",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/middleware/bearerAuth.js.map",
+    "node_modules/@modelcontextprotocol/sdk/dist/esm/server/auth/middleware/bearerAuth.js",
+    "node_modules/@modelcontextprotocol/sdk/README.md",
+    "node_modules/@hono/node-server/README.md",
+    "node_modules/side-channel-weakmap/README.md",
+    "node_modules/get-intrinsic/README.md",
+    "node_modules/get-intrinsic/CHANGELOG.md",
+    "node_modules/fresh/README.md",
+    "node_modules/fresh/HISTORY.md",
+    "node_modules/zod-to-json-schema/README.md",
+    "node_modules/zod-to-json-schema/contributing.md",
+    "node_modules/zod-to-json-schema/changelog.md",
+    "node_modules/pkce-challenge/README.md",
+    "node_modules/pkce-challenge/CHANGELOG.md",
+    "node_modules/zod/README.md",
+    "node_modules/wrappy/README.md",
+    "node_modules/which/README.md",
+    "node_modules/which/CHANGELOG.md",
+    "node_modules/vary/README.md",
+    "node_modules/vary/HISTORY.md",
+    "node_modules/unpipe/README.md",
+    "node_modules/unpipe/HISTORY.md",
+    "node_modules/type-is/README.md",
+    "node_modules/type-is/HISTORY.md",
+    "node_modules/toidentifier/README.md",
+    "node_modules/toidentifier/HISTORY.md",
+    "node_modules/statuses/README.md"
+  ]
+}

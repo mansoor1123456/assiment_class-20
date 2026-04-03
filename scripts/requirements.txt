@@ -1,0 +1,32 @@
+# Core Dependencies for Silver Tier AI Employee
+# Install with: pip install -r requirements.txt
+
+# File system monitoring
+watchdog>=3.0.0
+
+# Google Gmail API
+google-auth>=2.25.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.110.0
+
+# Browser automation (Playwright)
+playwright>=1.40.0
+
+# HTTP requests
+requests>=2.31.0
+
+# MCP (Model Context Protocol)
+mcp>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# JSON handling
+json5>=0.9.14
+
+# Logging enhancements
+colorlog>=6.8.0
+
+# Date/time handling
+python-dateutil>=2.8.2

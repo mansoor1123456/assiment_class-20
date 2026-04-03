@@ -1,0 +1,5 @@
+.env
+mcp.json
+odoo_mcp.js
+scripts/credentials/
+node_modules/

@@ -1,0 +1,68 @@
+2026-02-26 15:03:03,189 - INFO - Starting Watcher...
+2026-02-26 15:03:03,191 - INFO - Monitoring: inbox
+2026-02-26 15:03:03,192 - INFO - Monitoring: needs_action
+2026-02-26 15:03:03,192 - INFO - Monitoring: plans
+2026-02-26 15:03:03,192 - INFO - Monitoring: done
+2026-02-26 15:03:03,196 - INFO - Watcher running...
+2026-02-26 15:37:02,880 - INFO - New file in inbox: test_email.md
+2026-02-26 15:37:02,901 - INFO - Moved: inbox -> needs_action (test_email.md)
+2026-02-26 15:37:02,920 - INFO - Dashboard updated
+2026-02-26 15:37:02,921 - INFO - New file in needs_action: test_email.md
+2026-02-26 15:37:02,969 - INFO - Moved: needs_action -> plans (test_email.md)
+2026-02-26 15:37:02,972 - INFO - Dashboard updated
+2026-02-26 15:37:02,975 - INFO - New file in plans: test_email.md
+2026-02-26 15:37:03,045 - INFO - Moved: plans -> done (test_email.md)
+2026-02-26 15:37:03,055 - INFO - Dashboard updated
+2026-02-26 15:37:03,087 - INFO - New file in done: test_email.md
+2026-02-26 16:57:22,769 - INFO - New file in inbox: test_task.md
+2026-02-26 16:57:22,795 - INFO - Moved: inbox -> needs_action (test_task.md)
+2026-02-26 16:57:22,806 - INFO - Dashboard updated
+2026-02-26 16:57:22,807 - INFO - New file in needs_action: test_task.md
+2026-02-26 16:57:22,856 - INFO - Moved: needs_action -> plans (test_task.md)
+2026-02-26 16:57:22,860 - INFO - Dashboard updated
+2026-02-26 16:57:22,861 - INFO - New file in plans: test_task.md
+2026-02-26 16:57:22,898 - INFO - Moved: plans -> done (test_task.md)
+2026-02-26 16:57:22,904 - INFO - Dashboard updated
+2026-02-26 16:57:22,904 - INFO - New file in done: test_task.md
+2026-02-26 17:38:10,376 - INFO - Stopped
+2026-03-04 22:40:20,010 - INFO - Starting Watcher...
+2026-03-04 22:40:20,013 - INFO - Monitoring: inbox
+2026-03-04 22:40:20,014 - INFO - Monitoring: needs_action
+2026-03-04 22:40:20,014 - INFO - Monitoring: plans
+2026-03-04 22:40:20,014 - INFO - Monitoring: done
+2026-03-04 22:40:20,018 - INFO - Watcher running...
+2026-03-04 23:08:14,282 - INFO - New file in needs_action: EMAIL_Test_1_Email_for_AI_Watcher_19cba07d9d556ddb.md
+2026-03-04 23:08:14,335 - INFO - Moved: needs_action -> plans (EMAIL_Test_1_Email_for_AI_Watcher_19cba07d9d556ddb.md)
+2026-03-04 23:08:14,345 - INFO - Dashboard updated
+2026-03-04 23:08:14,346 - INFO - New file in plans: EMAIL_Test_1_Email_for_AI_Watcher_19cba07d9d556ddb.md
+2026-03-04 23:08:14,372 - INFO - Moved: plans -> done (EMAIL_Test_1_Email_for_AI_Watcher_19cba07d9d556ddb.md)
+2026-03-04 23:08:14,376 - INFO - Dashboard updated
+2026-03-04 23:08:14,378 - INFO - New file in done: EMAIL_Test_1_Email_for_AI_Watcher_19cba07d9d556ddb.md
+2026-03-05 02:48:11,975 - INFO - Stopped
+2026-03-05 23:38:20,698 - INFO - Starting Watcher...
+2026-03-05 23:38:20,702 - INFO - Monitoring: inbox
+2026-03-05 23:38:20,703 - INFO - Monitoring: needs_action
+2026-03-05 23:38:20,704 - INFO - Monitoring: plans
+2026-03-05 23:38:20,706 - INFO - Monitoring: done
+2026-03-05 23:38:20,713 - INFO - Watcher running...
+2026-03-05 23:48:50,976 - INFO - New file in needs_action: EMAIL_Test_2_Email_for_AI_Watcher_19cbf531ea9c3b8e.md
+2026-03-05 23:48:51,063 - INFO - Moved: needs_action -> plans (EMAIL_Test_2_Email_for_AI_Watcher_19cbf531ea9c3b8e.md)
+2026-03-05 23:48:51,084 - INFO - Dashboard updated
+2026-03-05 23:48:51,085 - INFO - New file in plans: EMAIL_Test_2_Email_for_AI_Watcher_19cbf531ea9c3b8e.md
+2026-03-05 23:48:51,129 - INFO - Moved: plans -> done (EMAIL_Test_2_Email_for_AI_Watcher_19cbf531ea9c3b8e.md)
+2026-03-05 23:48:51,136 - INFO - Dashboard updated
+2026-03-05 23:48:51,137 - INFO - New file in done: EMAIL_Test_2_Email_for_AI_Watcher_19cbf531ea9c3b8e.md
+2026-03-07 00:12:56,928 - INFO - Starting Watcher...
+2026-03-07 00:12:56,930 - INFO - Monitoring: inbox
+2026-03-07 00:12:56,931 - INFO - Monitoring: needs_action
+2026-03-07 00:12:56,931 - INFO - Monitoring: plans
+2026-03-07 00:12:56,932 - INFO - Monitoring: done
+2026-03-07 00:12:56,935 - INFO - Watcher running...
+2026-03-07 00:14:45,618 - INFO - New file in needs_action: EMAIL_No_Subject_19cc483f43dd1c8c.md
+2026-03-07 00:14:45,647 - INFO - Moved: needs_action -> plans (EMAIL_No_Subject_19cc483f43dd1c8c.md)
+2026-03-07 00:14:45,650 - INFO - Dashboard updated
+2026-03-07 00:14:45,651 - INFO - New file in plans: EMAIL_No_Subject_19cc483f43dd1c8c.md
+2026-03-07 00:14:45,670 - INFO - Moved: plans -> done (EMAIL_No_Subject_19cc483f43dd1c8c.md)
+2026-03-07 00:14:45,673 - INFO - Dashboard updated
+2026-03-07 00:14:45,674 - INFO - New file in done: EMAIL_No_Subject_19cc483f43dd1c8c.md
+2026-03-07 01:14:27,941 - INFO - Stopped

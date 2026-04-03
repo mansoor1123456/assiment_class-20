@@ -1,0 +1,54 @@
+2026-03-04 16:12:38,685 - INFO - ==================================================
+2026-03-04 16:12:38,687 - INFO - Gmail Watcher - Silver Tier
+2026-03-04 16:12:38,687 - INFO - ==================================================
+2026-03-04 16:12:38,688 - INFO - Starting OAuth flow...
+2026-03-04 16:12:39,454 - INFO - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=649426565303-l5l43s43cg7adc4ogm6stvhtdnkmr9kq.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8080%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.readonly&state=vEAXW5Bgn8snkEpZ9Pjqgb5wTmXh7d&code_challenge=q1ysbg6fKfnmQFSQvOcsUjwF9ChNYSHtTayt4kJEMCg&code_challenge_method=S256&access_type=offline
+2026-03-04 16:32:14,689 - INFO - "GET /?state=vEAXW5Bgn8snkEpZ9Pjqgb5wTmXh7d&iss=https://accounts.google.com&code=4/0AfrIepDfR0YoS5ZxiLEjn6sAot0xx1W7uqQqannsFP9XTwroYupSc5xJNERRCydePDdazw&scope=https://www.googleapis.com/auth/gmail.readonly HTTP/1.1" 200 65
+2026-03-04 16:32:15,495 - INFO - Credentials saved
+2026-03-04 16:32:15,531 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 16:32:15,900 - INFO - Monitoring Gmail every 120 seconds
+2026-03-04 16:32:15,901 - INFO - Watching folder: C:\Q-4\hackathon-0\silver_tier\Needs_Action
+2026-03-04 16:32:18,064 - INFO - Created action file: EMAIL_Postgres_PGBouncer_minor_versi_19ca0f2a91520078.md
+2026-03-04 16:32:18,339 - INFO - Created action file: EMAIL_Consumption_history_API__chang_19c350c2df5aeddf.md
+2026-03-04 16:32:18,595 - INFO - Created action file: EMAIL__Product_Update__Automatic_ena_19c341723b72fb60.md
+2026-03-04 16:32:18,798 - INFO - Created action file: EMAIL_Simplified_Auth_SDK__New_VPC_E_19c10be5f0d5e48b.md
+2026-03-04 16:32:19,107 - INFO - Created action file: EMAIL_Qdrant_2026__Edge_Search__Free_19c0fef7f73785c8.md
+2026-03-04 16:32:19,323 - INFO - Created action file: EMAIL_Inactive_cluster_was_deleted_19c0baa5ad558330.md
+2026-03-04 16:32:19,554 - INFO - Created action file: EMAIL_Security_alert_for_mansoorcrea_19c095e74b8a3a5c.md
+2026-03-04 16:32:19,782 - INFO - Created action file: EMAIL_Security_alert_for_mansoorcrea_19c0602e37774998.md
+2026-03-04 16:32:20,020 - INFO - Created action file: EMAIL_Security_alert_for_mansoorcrea_19c05c4d5d561a93.md
+2026-03-04 16:32:20,237 - INFO - Created action file: EMAIL_Security_alert_for_mansoorcrea_19c03b665cf39265.md
+2026-03-04 17:16:26,069 - INFO - Created action file: EMAIL_Test_Email_for_AI_Watcher_19cb8c6b675ecfd3.md
+2026-03-04 17:26:27,571 - INFO - Created action file: EMAIL_2026_Freelance_Playbook__Trend_19c02b6bf3a75ecc.md
+2026-03-04 17:26:27,804 - INFO - Created action file: EMAIL_Security_alert_19c010fb5e27658e.md
+2026-03-04 17:26:28,018 - INFO - Created action file: EMAIL_Postgres_protocol_3_2_support__19becaee44b5a0b4.md
+2026-03-04 17:26:28,266 - INFO - Created action file: EMAIL_Build_smarter_search_with_adva_19b27688b893899c.md
+2026-03-04 17:26:28,521 - INFO - Created action file: EMAIL_Freelance_Smarter_in_2025__Wha_199a417ad89fe4fd.md
+2026-03-04 17:26:28,753 - INFO - Created action file: EMAIL_AI__Loyalty___More__Smart_Ways_198f6ffc6be2b6cd.md
+2026-03-04 17:26:29,035 - INFO - Created action file: EMAIL_Mansoor__follow_Balint_Bogdan__196b5430f81c20b1.md
+2026-03-04 17:26:29,251 - INFO - Created action file: EMAIL_Freelance__Fiverr_and_Microsof_196b4d61c8cb56e8.md
+2026-03-04 17:36:32,656 - INFO - Created action file: EMAIL_New_login_to_your_Hugging_Face_19be034104460f52.md
+2026-03-04 17:49:12,586 - INFO - Stopping Gmail Watcher...
+2026-03-04 22:46:04,873 - INFO - ==================================================
+2026-03-04 22:46:04,874 - INFO - Gmail Watcher - Silver Tier
+2026-03-04 22:46:04,874 - INFO - ==================================================
+2026-03-04 22:46:05,437 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 22:46:05,454 - INFO - Monitoring Gmail every 120 seconds
+2026-03-04 22:46:05,456 - INFO - Watching folder: C:\Q-4\hackathon-0\silver_tier\Needs_Action
+2026-03-04 23:08:14,255 - INFO - Created action file: EMAIL_Test_1_Email_for_AI_Watcher_19cba07d9d556ddb.md
+2026-03-05 02:48:04,469 - INFO - Stopping Gmail Watcher...
+2026-03-05 23:38:45,544 - INFO - ==================================================
+2026-03-05 23:38:45,566 - INFO - Gmail Watcher - Silver Tier
+2026-03-05 23:38:45,566 - INFO - ==================================================
+2026-03-05 23:38:46,150 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-05 23:38:46,201 - INFO - Monitoring Gmail every 120 seconds
+2026-03-05 23:38:46,212 - INFO - Watching folder: C:\Q-4\hackathon-0\silver_tier\Needs_Action
+2026-03-05 23:48:50,852 - INFO - Created action file: EMAIL_Test_2_Email_for_AI_Watcher_19cbf531ea9c3b8e.md
+2026-03-07 00:14:36,451 - INFO - ==================================================
+2026-03-07 00:14:36,452 - INFO - Gmail Watcher - Silver Tier
+2026-03-07 00:14:36,452 - INFO - ==================================================
+2026-03-07 00:14:44,045 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-07 00:14:44,108 - INFO - Monitoring Gmail every 120 seconds
+2026-03-07 00:14:44,108 - INFO - Watching folder: C:\Q-4\hackathon-0\silver_tier\Needs_Action
+2026-03-07 00:14:45,615 - INFO - Created action file: EMAIL_No_Subject_19cc483f43dd1c8c.md
+2026-03-07 01:14:19,219 - INFO - Stopping Gmail Watcher...
